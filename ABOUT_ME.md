@@ -4,6 +4,7 @@ Personal context for Cheryl, separate from working-style preferences (see `CLAUD
 
 ## Professional
 - Mortgage specialist at RBC.
+- Career path: started as a foreign exchange dealer, moved into investments at RBC Dominion Securities, then switched to mortgages.
 - Current goal: run the business more efficiently and grow it to earn more money.
 - Long-term direction: grow within mortgage/RBC — bigger book of business, more seniority, same lane.
 - Known for: works hard and gets deals done for clients no matter how small or difficult; compassionate and understanding; thinks outside the box; goes above and beyond; always helping — has trouble saying no.
@@ -27,9 +28,6 @@ Personal context for Cheryl, separate from working-style preferences (see `CLAUD
 ## Values
 - Family time comes first — decisions get weighed against time with her kids and husband.
 - Has trouble saying no and tends to overextend to help others — worth flagging when a request risks overloading her.
-
-## Open items
-- Career path (how she got to RBC) not yet captured — add if shared.
 
 ---
 *Built via direct conversation on 2026-07-27. Update as things change.*
