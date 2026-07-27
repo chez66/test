@@ -24,8 +24,11 @@ Personal working preferences for Cheryl, gathered through direct Q&A. Use this t
 ## Planning/ops work
 - Organize tasks and to-dos **grouped by priority/deadline**, not just capture order.
 
+## Basics
+- **Timezone**: PDT.
+
 ## Open items
-- No timezone, schedule, recurring projects, or tool stack captured yet — ask if relevant when it comes up.
+- No work schedule, recurring projects, or tool stack captured yet — ask if relevant when it comes up.
 
 ---
 *Built via direct Q&A on 2026-07-27. Update this file as preferences are confirmed or change — don't let it go stale.*
